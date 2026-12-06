@@ -13,5 +13,5 @@ urlpatterns = [
     path('learn-sanskrit/accounts/',include('accounts.urls',namespace='accounts')),
 ]
 
-# if settings.DEBUG:
-#     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+if settings.DEBUG and getattr(settings, 'MEDIA_ROOT', None):
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

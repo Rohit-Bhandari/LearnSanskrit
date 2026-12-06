@@ -1,0 +1,348 @@
+[
+  {
+    "model": "sanskrit.sanskritlessons",
+    "pk": "Introduction",
+    "fields": {
+      "q_number": 1,
+      "lesson_icon": "pics/Om_black.svg.png",
+      "lessons_description": "Some basic terminologies in Sanskrit"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritlessons",
+    "pk": "Swaras",
+    "fields": {
+      "q_number": 2,
+      "lesson_icon": "pics/a_Devanagari_YHDxx62.png",
+      "lessons_description": "The vowels of the Sanskrit languauge."
+    }
+  },
+  {
+    "model": "sanskrit.sanskritlessons",
+    "pk": "Vyanjanas",
+    "fields": {
+      "q_number": 3,
+      "lesson_icon": "pics/ka_Ix8Q1ER.png",
+      "lessons_description": "These are the consonants of the Sanskrit language."
+    }
+  },
+  {
+    "model": "sanskrit.sanskritlessons",
+    "pk": "Maheshwara Sutrani",
+    "fields": {
+      "q_number": 4,
+      "lesson_icon": "pics/imageedit_5_7298156701.png",
+      "lessons_description": "Māheśvara Sūtrāṇi are fourteen verses that organize the phonemes of Sanskrit."
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 8,
+    "fields": {
+      "key_question": "Swaras",
+      "description": "The Sanskrit Alphabets called as Varnamala consists of 52 letters. \r\nThey are grouped as Swaras(vowels) and Vyanajanas(consonants).\r\nThere are 16 vowels and 36 consonants.",
+      "desc_image": "pics/complete_varanamala.jpg",
+      "question": "What are Swaras?",
+      "answer": "Vowels",
+      "q_type": "s"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 9,
+    "fields": {
+      "key_question": "Swaras",
+      "description": "The Swaras are the vowels of the Sanskrit Language. There are totally 16 vowels starting with अ and ending with अः",
+      "desc_image": "pics/swaras.jpg",
+      "question": "Which is the first Swara?",
+      "answer": "अ",
+      "q_type": "t"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 10,
+    "fields": {
+      "key_question": "Swaras",
+      "description": "",
+      "desc_image": "pics/design.png",
+      "question": "Total number of Swaras in Sanskrit?",
+      "answer": "There are totally 16 Swaras",
+      "q_type": "j"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 11,
+    "fields": {
+      "key_question": "Vyanjanas",
+      "description": "The Vyanjanas are the consonants of the Sanskrit Language. There are totally 33 consonants starting with क and ending with ह .There are also 3 special conjunct consonants.",
+      "desc_image": "pics/vyanajanas.jpg",
+      "question": "Which is the first Vyanjana?",
+      "answer": "क",
+      "q_type": "s"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 13,
+    "fields": {
+      "key_question": "Introduction",
+      "description": "",
+      "desc_image": "pics/design.png",
+      "question": "Select the correct option for \"Boy\"",
+      "answer": "बालकः",
+      "q_type": "s"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 14,
+    "fields": {
+      "key_question": "Introduction",
+      "description": "",
+      "desc_image": "pics/design.png",
+      "question": "बालकः जलं पिबति",
+      "answer": "A boy drinks water",
+      "q_type": "t"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 15,
+    "fields": {
+      "key_question": "Introduction",
+      "description": "",
+      "desc_image": "pics/design.png",
+      "question": "अहं शालम् गच्छामि",
+      "answer": "I go to School",
+      "q_type": "j"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 16,
+    "fields": {
+      "key_question": "Maheshwara Sutrani",
+      "description": "Maheswara Sutra is the most ancient known Sanskrit alphabet sequence. This alphabet sequence is at the same time a powerful Mantra and the vibrations of its sound has healing powers.\r\nSanskrit Language, which the Puranas describe as the Language of Gods, was from the sound of Lord Siva’s Damru, a percussion instrument which adorns Lord Shiva’s hand. They are popularly known as the Shiva Sutras because they are said to have been revealed to Pāṇini by Shiva.",
+      "desc_image": "pics/ms_chart.jpg",
+      "question": "Who revealed the sutras to Panini",
+      "answer": "Lord Shiva",
+      "q_type": "t"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 17,
+    "fields": {
+      "key_question": "Maheshwara Sutrani",
+      "description": "",
+      "desc_image": "pics/design.png",
+      "question": "Total number of verses?",
+      "answer": "There are 14 verses",
+      "q_type": "j"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 18,
+    "fields": {
+      "key_question": "Maheshwara Sutrani",
+      "description": "",
+      "desc_image": "pics/design.png",
+      "question": "Who composed the Maheswara Sutras",
+      "answer": "Panini",
+      "q_type": "s"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritquestions",
+    "pk": 19,
+    "fields": {
+      "key_question": "Vyanjanas",
+      "description": "",
+      "desc_image": "pics/design.png",
+      "question": "What are Vyanjanas",
+      "answer": "Consonants",
+      "q_type": "t"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 17,
+    "fields": {
+      "key_answer": 8,
+      "ans_choice": "Vowels",
+      "ans_image": "pics/a_Devanagari_bBGTRZ2.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 18,
+    "fields": {
+      "key_answer": 8,
+      "ans_choice": "Consonants",
+      "ans_image": "pics/ka_KUZqE9j.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 19,
+    "fields": {
+      "key_answer": 8,
+      "ans_choice": "Letters",
+      "ans_image": "pics/alphabets.jpg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 20,
+    "fields": {
+      "key_answer": 8,
+      "ans_choice": "Phonetics",
+      "ans_image": "pics/phonetics.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 21,
+    "fields": {
+      "key_answer": 13,
+      "ans_choice": "बाला",
+      "ans_image": "pics/shizukaminamoto_0j8NlX4.jpg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 22,
+    "fields": {
+      "key_answer": 13,
+      "ans_choice": "बालकः",
+      "ans_image": "pics/raju_1HXpLOJ.jpeg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 23,
+    "fields": {
+      "key_answer": 13,
+      "ans_choice": "मार्जरः",
+      "ans_image": "pics/tom_pidbWfx.jpeg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 24,
+    "fields": {
+      "key_answer": 13,
+      "ans_choice": "भाल्लूकः",
+      "ans_image": "pics/baloo-jungle-book_WVdKZP8.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 25,
+    "fields": {
+      "key_answer": 13,
+      "ans_choice": "स्त्री",
+      "ans_image": "pics/design.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 26,
+    "fields": {
+      "key_answer": 13,
+      "ans_choice": "पुरुषः",
+      "ans_image": "pics/mr-bean1_YhNJkiP.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 27,
+    "fields": {
+      "key_answer": 18,
+      "ans_choice": "Panini",
+      "ans_image": "pics/panini.jpeg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 28,
+    "fields": {
+      "key_answer": 18,
+      "ans_choice": "Kalidasa",
+      "ans_image": "pics/MahakaviKalidasa.jpg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 29,
+    "fields": {
+      "key_answer": 18,
+      "ans_choice": "Vishwamitra",
+      "ans_image": "pics/Vishwamitra.jpg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 30,
+    "fields": {
+      "key_answer": 18,
+      "ans_choice": "Chanakya",
+      "ans_image": "pics/chanakya.jpeg"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 31,
+    "fields": {
+      "key_answer": 11,
+      "ans_choice": "म",
+      "ans_image": "pics/mA.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 32,
+    "fields": {
+      "key_answer": 11,
+      "ans_choice": "च",
+      "ans_image": "pics/chA.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 33,
+    "fields": {
+      "key_answer": 11,
+      "ans_choice": "य",
+      "ans_image": "pics/ya.png"
+    }
+  },
+  {
+    "model": "sanskrit.sanskritanswers",
+    "pk": 34,
+    "fields": {
+      "key_answer": 11,
+      "ans_choice": "क",
+      "ans_image": "pics/ka_iGjhVlG.png"
+    }
+  },
+  {
+    "model": "sanskrit.audio",
+    "pk": 1,
+    "fields": {
+      "name": "Correct",
+      "file": "audio/accomplished.mp3"
+    }
+  },
+  {
+    "model": "sanskrit.audio",
+    "pk": 2,
+    "fields": {
+      "name": "Wrong",
+      "file": "audio/get-outta-here.mp3"
+    }
+  }
+]
